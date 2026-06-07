@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "技术与文明",
+      "kind": "book",
+      "author": "刘易斯·芒福德",
+      "url": "",
+      "tags": ["技术史", "城市", "现代性"],
+      "status": "reading",
+      "progress": 42,
+      "notes": "关注技术系统如何改变社会组织。",
+      "added_at": "2026-06-07",
+      "updated_at": "2026-06-07"
+    },
+    {
+      "id": 2,
+      "title": "The Cathedral and the Bazaar",
+      "kind": "article",
+      "author": "Eric S. Raymond",
+      "url": "http://www.catb.org/~esr/writings/cathedral-bazaar/",
+      "tags": ["开源", "协作", "软件文化"],
+      "status": "todo",
+      "progress": 0,
+      "notes": "适合与平台治理主题一起读。",
+      "added_at": "2026-06-07",
+      "updated_at": "2026-06-07"
+    }
+  ],
+  "weekly_plans": [
+    {
+      "week": "2026-W24",
+      "theme": "技术系统与公共生活",
+      "item_ids": [1, 2],
+      "goal": "完成第一本书两章，并整理开源协作的阅读札记。",
+      "created_at": "2026-06-07"
+    }
+  ]
+}
